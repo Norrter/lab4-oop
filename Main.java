@@ -2,7 +2,6 @@ import animals.*;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("=== СИСТЕМА УПРАВЛЕНИЯ ЗООПАРКОМ ===");
-        Menu.showMainMenu();
+        new Gui();
     }
 }

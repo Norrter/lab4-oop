@@ -3,7 +3,7 @@ import animals.Animal;
 import java.util.ArrayList;
 
 public class Zoo {
-    private ArrayList<Animal> animals;
+    public ArrayList<Animal> animals;
 
     public Zoo(){
         animals = new ArrayList<Animal>();

@@ -55,4 +55,10 @@ public abstract class Animal {
                 ", Среда обитания: " + habitat +
                 ", Продолжительность жизни: " + lifespan + " лет");
     }
+
+    @Override
+    public String toString() {
+        return name ;
+    }
+
 }
